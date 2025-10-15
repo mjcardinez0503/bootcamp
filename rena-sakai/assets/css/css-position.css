@@ -1,0 +1,27 @@
+.static {
+    position: static;
+    left: 10px;
+    top: 10px;
+}
+
+.relative {
+    position: relative;
+    left: 30px;
+    top: 10px;
+}
+
+.absolute {
+    position: absolute;
+    left: 40px;
+    top: 50px;
+}
+
+img {
+    position: fixed;
+    width: 150px;
+    height: 150px;
+}
+
+.par1 {
+    width: 100px;
+}

@@ -1,0 +1,24 @@
+.display-block {
+    border: 1px solid black;
+    display: block;
+    width: 100px;
+    height: 100px;
+}
+
+.display-inline {
+    border: 1px solid red;
+    display: inline;
+    width: 100px;
+    height: 100px;
+}
+
+.inline-block {
+    border: 1px solid blue;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+}
+
+.none {
+    display: none;
+}

@@ -1,0 +1,72 @@
+.background1 {
+    background-color: red;
+    margin: 20px 40px 60px 80px;
+}
+
+.background2 {
+    background-color: blue;
+    height: 250px;
+    width: 350px;
+    margin-top: 15px;
+    margin-left: 30px;
+    box-shadow: 10px 20px 15px 20px orange;
+}
+
+.padding {
+    background-color: green;
+    padding: 10px 20px 30px 40px;
+}
+
+.individual-padding {
+    background-color: salmon;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.border {
+    border-width: 5px;
+    border-color: aqua;
+    border-style: outset;
+    border-radius: 50px;
+}
+
+.border-shorthand {
+    border: solid red 10px;
+}
+
+.individual-border {
+    margin-top: 30px;
+    border-top: 3px solid blue;
+    border-right: 3px double green;
+    border-bottom: 3px dashed orangered;
+    border-left: 3px dotted crimson;
+}
+
+.width {
+    width: 100px;
+    height: 300px;
+    overflow: scroll;
+}
+
+.content-box {
+    border: 1px solid red;
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+    box-sizing: content-box;
+}
+
+.border-box {
+    border: 1px solid blue;
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.center-content {
+    width: 300px;
+    border: 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+}
